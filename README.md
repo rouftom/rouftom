@@ -2,7 +2,7 @@
 - 👀 I’m interested in mobile, web technologies and blockchain
 - 🌱 I’m currently learning Blockchain and DLT
 - 💞️ I’m looking to collaborate on cool projects
-- 📫 How to reach me: rouftom@djotta.shop or rouftomb@gmail.com
+- 📫 How to reach me: rouftomb@gmail.com
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=rouftom)](https://github.com/ryo-ma/github-profile-trophy)
 
